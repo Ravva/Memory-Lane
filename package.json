@@ -8,8 +8,8 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"start": "vite --open",
-		"format": "bunx biome format --write .",
-		"check": "bunx biome check --write ."
+		"format": "npx biome format --write .",
+		"check": "npx biome check --write ."
 	},
 	"keywords": ["memory", "timeline", "pwa", "mobile-first"],
 	"author": "",

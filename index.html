@@ -5,19 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="theme-color" content="#d4a574">
+    <meta name="theme-color" content="#0a0c10">
     <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
-    <title>Memory Lane</title>
+    <title>🛤️ Memory Lane [Terminal Edition]</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Terminal Overlay Effects -->
+    <div class="hc-scanlines"></div>
+    <div class="hc-vignette"></div>
+    <div class="hc-grid"></div>
+
     <header>
+        <div class="hc-chrome-header">
+            <div class="hc-chrome-dots">
+                <span class="hc-dot red"></span>
+                <span class="hc-dot yellow"></span>
+                <span class="hc-dot green"></span>
+            </div>
+            <div class="hc-chrome-title">$ whoami --memory-lane</div>
+            <button id="theme-toggle" class="btn-icon" title="Сменить тему">🌙</button>
+        </div>
         <div class="header-top">
             <h1>🛤️ Memory Lane</h1>
-            <button id="theme-toggle" class="btn-icon" title="Сменить тему">🌙</button>
+            <div class="terminal-status-glow"></div>
         </div>
     </header>
 
